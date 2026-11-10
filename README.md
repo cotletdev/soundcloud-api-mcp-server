@@ -48,7 +48,7 @@ Free for your own use, your own business included ([license](#license)).
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-141318)](#requirements)
 [![License: Elastic 2.0](https://img.shields.io/badge/license-Elastic%202.0-141318)](https://github.com/cotletdev/soundcloud-api-mcp-server/blob/main/LICENSE)
 
-Also on Odel: https://odel.app/modules/cotlet/soundcloud
+Also on Odel: https://odel.app/modules/cotlet/soundcloud and mcpbeat: https://mcpbeat.com/mcp-servers/cotlet/soundcloud/
 
 ```bash
 git clone https://github.com/cotletdev/soundcloud-api-mcp-server.git && cd soundcloud-api-mcp-server
