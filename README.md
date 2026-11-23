@@ -425,7 +425,7 @@ The REST API answers `{"error": "<code>", "message": "..."}`. The MCP server ret
 | When SoundCloud changes its web app | `git pull` once we have fixed it | fixed for you, every tool tested daily |
 | Works with | MCP clients on your machine, local scripts | Claude.ai and ChatGPT connectors, n8n, Make, Zapier, any HTTP client |
 | Who may use it | you and your own business | you, teams, labels, businesses, agencies |
-| Price | free | free 7-day trial with 2,000 credits, no card; then one-time packs from $29 for 5,000 credits |
+| Price | free | free 7-day trial, no card; then one-time packs from $29 for 5,000 credits |
 
 On the hosted version a successful call uses 10 credits, failed calls are free, and the Cloud Browser uses 50 credits a day while it has an app enabled for agents. [Full pricing](https://cotlet.dev/pricing).
 
